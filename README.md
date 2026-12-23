@@ -1,70 +1,141 @@
-# Getting Started with Create React App
+# 📅 SB Calendar
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern calendar web application built with React and TypeScript, designed to provide a web-based calendar experience through a clean and organized frontend interface.
 
-## Available Scripts
+**🚀 Live Demo:** [Open SB Calendar](https://project-5iatd.vercel.app/)
 
-In the project directory, you can run:
+**👨‍💻 Developer:** [Mohammad Aavesh Khatri](https://github.com/mohommadi198)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 📸 Preview
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+<!-- Add application screenshots here -->
 
-### `npm test`
+*Screenshots coming soon.*
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Project Overview
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+SB Calendar is a frontend calendar application developed using React and TypeScript.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The project focuses on modern frontend development, component-based architecture, type-safe application code, and a responsive web experience.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend framework |
+| TypeScript | Type-safe development |
+| CSS3 | Styling and layouts |
+| HTML5 | Web structure |
+| npm | Package management |
+| Create React App | Development and build tooling |
+| Vercel | Deployment and hosting |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📁 Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```text
+SB-Calendar/
+│
+├── public/              # Static assets
+│
+├── src/                 # Application source code
+│
+├── .env                 # Environment configuration (local only)
+├── .gitignore           # Git ignore rules
+├── package.json         # Project dependencies and scripts
+├── package-lock.json    # Dependency lock file
+├── tsconfig.json        # TypeScript configuration
+└── README.md            # Project documentation
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🚀 Getting Started
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Follow these steps to run SB Calendar locally.
 
-## Learn More
+### Prerequisites
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Node.js
+- npm
+- Git
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. Clone the repository
 
-### Code Splitting
+```bash
+git clone https://github.com/mohommadi198/SB-Calendar.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 2. Navigate to the project directory
 
-### Analyzing the Bundle Size
+```bash
+cd SB-Calendar
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 3. Install dependencies
 
-### Making a Progressive Web App
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 4. Configure environment variables
 
-### Advanced Configuration
+If the application requires environment variables, create a local `.env` file and configure the variables expected by the application.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+For Create React App, client-side environment variables generally use the `REACT_APP_` prefix.
 
-### Deployment
+Never expose private credentials in frontend environment variables.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 5. Start the development server
 
-### `npm run build` fails to minify
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Open your browser:
+
+http://localhost:3000
+
+## 📦 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm start` | Start the development server |
+| `npm test` | Run tests |
+| `npm run build` | Generate the production build |
+| `npm run eject` | Eject Create React App configuration |
+
+## 🌐 Deployment
+
+SB Calendar is deployed on Vercel.
+
+**[Visit Live Application →](https://project-5iatd.vercel.app/)**
+
+To deploy your own version:
+
+1. Import the repository into Vercel.
+2. Configure the required environment variables.
+3. Deploy the project.
+
+## 🎯 Development Goals
+
+- Practice React and TypeScript development.
+- Build organized frontend components.
+- Improve type-safe application development.
+- Create a responsive web application.
+- Understand frontend deployment workflows.
+
+## 👨‍💻 Developer
+
+**Mohammad Aavesh Khatri**
+
+- GitHub: [@mohommadi198](https://github.com/mohommadi198)
+- Portfolio: [moaaveshkhatri.netlify.app](https://moaaveshkhatri.netlify.app)
+- LinkedIn: [Mohammad Aavesh Khatri](https://www.linkedin.com/in/mohommad-aavesh-khatri/)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+
+**Built with ❤️ by Aavesh.**
